@@ -360,7 +360,7 @@ https://github.com/RinkeshAbbad/GuideWire-DevTrails
 
 ## 🧑‍💻 Team
 
-**Team InnoveX**
+**Team InnovateX**
 
 ---
 
