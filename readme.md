@@ -2,7 +2,7 @@
 
 ## 📌 Overview
 
-**VIPE (Verified Income Protection Engine)** is an AI-powered **parametric insurance platform** designed to protect gig workers from **verified income loss caused by external disruptions** such as extreme weather, pollution, and mobility restrictions.
+**VIPE (Verified Income Protection Engine)** is an AI-powered **parametric insurance platform enhanced with intelligent verification** designed to protect gig workers from **verified income loss caused by external disruptions** such as extreme weather, pollution, and mobility restrictions.
 
 Unlike traditional insurance systems, VIPE ensures **accurate, fraud-resistant, and instant payouts** using a **Multi-Source Truth Engine + AI Decision Layer**.
 
@@ -99,6 +99,7 @@ Traffic Index (0–1 scale):
 * Traffic Index < 0.4
 
 **APIs:** Mapbox / Google Maps
+Traffic data is normalized into a 0–1 Traffic Index based on congestion levels provided by the API.
 
 ---
 
@@ -150,6 +151,7 @@ risk_score = f(rainfall, AQI, traffic, time_of_day)
 
 ```
 confidence = (0.4 × weather) + (0.3 × traffic) + (0.3 × activity)
+Weights are assigned based on relative reliability of signals, with environmental data having the highest impact.
 ```
 
 ---
@@ -182,13 +184,26 @@ ELSE → ❌ Rejected
 
 **Model:**
 
-* Linear Regression / Random Forest
+* Lightweight regression model trained on simulated disruption data
 
 **Output:**
 
 * Risk Score (0–1)
 
 ---
+
+## ⚡ System Reliability
+
+- API fallback using simulated data
+- Graceful degradation in case of API failure
+- Cached responses for faster processing
+
+## 🧪 Implementation Status
+
+- Backend APIs: Implemented (Spring Boot)
+- AI Service: Risk scoring model implemented
+- External APIs: Integrated with fallback
+- Claim Engine: Fully functional
 
 ## 🔒 Fraud Prevention System
 
